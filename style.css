@@ -475,11 +475,13 @@ tbody tr:hover {
 
 .indicator-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 24px;
-  align-items: center;
+  grid-template-columns: 1fr;
+  gap: 20px;
 }
 
+.indicator-grid > div {
+  min-width: 0;
+}
 .chart-box {
   position: relative;
   height: 270px;
