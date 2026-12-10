@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аналіз економічної безпеки Чилі — Гудим Владислав</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="flag-badge" aria-hidden="true">
+          <span class="flag-top">
+            <span class="flag-blue">★</span>
+            <span class="flag-white"></span>
+          </span>
+          <span class="flag-red"></span>
+        </span>
+        <span>Економічна безпека: Чилі</span>
+      </a>
+      <nav aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Про автора</a></li>
+          <li><a href="analysis.html" class="active">Аналіз безпеки Чилі</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero-tag">Комплексне оцінювання за 9 індикаторами · World Bank Data</span>
+      <h1>Аналіз економічної безпеки Республіки Чилі</h1>
+      <p>
+        Порівняння фактичних та середніх показників із пороговими інтервалами, побудова лінійних трендів,
+        ідентифікація безпечних і небезпечних тенденцій та формування узагальненого аналітичного висновку.
+      </p>
+    </section>
+
+    <!-- KPI Summary -->
+    <section class="grid-3" aria-label="Зведені показники">
+      <div class="kpi-card green">
+        <div class="kpi-title">Оптимальний рівень (3 з 9)</div>
+        <div class="kpi-num">33,3%</div>
+        <div style="font-size: 0.86rem; color: var(--text-muted);">
+          Тривалість життя жінок, покриття імпорту експортом, загальний борг
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-title">Задовільний рівень (2 з 9)</div>
+        <div class="kpi-num">22,2%</div>
+        <div style="font-size: 0.86rem; color: var(--text-muted);">
+          Урожайність зернових культур, тривалість життя чоловіків
+        </div>
+      </div>
+      <div class="kpi-card accent">
+        <div class="kpi-title">Незадовільний та небезпечний (4 з 9)</div>
+        <div class="kpi-num">44,5%</div>
+        <div style="font-size: 0.86rem; color: var(--text-muted);">
+          Смертність немовлят (дівчатка і хлопчики), витрати на R&amp;D, розрив доходів
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Comparison Table -->
+    <section class="card" style="margin-bottom: 28px;">
+      <h2>📋 Зведена матриця індикаторів та порогових значень</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Індикатор економічної безпеки</th>
+              <th>Період</th>
+              <th class="num">Середнє</th>
+              <th>Пороговий інтервал</th>
+              <th>Рівень безпеки</th>
+              <th>Тренд</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Урожайність зернових культур, ц/га</td>
+              <td>2015–2024</td>
+              <td class="num"><strong>66,86</strong></td>
+              <td>(55; 75]</td>
+              <td><span class="badge badge-satisfactory">Задовільний</span></td>
+              <td>Негативний (спадний)</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Очікувана тривалість життя при народженні, жінки (років)</td>
+              <td>2015–2024</td>
+              <td class="num"><strong>82,43</strong></td>
+              <td>[78; ∞)</td>
+              <td><span class="badge badge-optimal">Оптимальний</span></td>
+              <td>Позитивний (висхідний)</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Очікувана тривалість життя при народженні, чоловіки (років)</td>
+              <td>2015–2024</td>
+              <td class="num"><strong>77,91</strong></td>
+              <td>[75; 78)</td>
+              <td><span class="badge badge-satisfactory">Задовільний</span></td>
+              <td>Позитивний (висхідний)</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Смертність немовлят, дівчатка (на 1000 живонароджених)</td>
+              <td>2015–2024</td>
+              <td class="num"><strong>5,66</strong></td>
+              <td>[5; 7)</td>
+              <td><span class="badge badge-unsatisfactory">Незадовільний</span></td>
+              <td>Позитивний (зниження)</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Смертність немовлят, хлопчики (на 1000 живонароджених)</td>
+              <td>2015–2024</td>
+              <td class="num"><strong>6,62</strong></td>
+              <td>[5; 7)</td>
+              <td><span class="badge badge-unsatisfactory">Незадовільний</span></td>
+              <td>Позитивний (зниження)</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Коефіцієнт покриття імпорту експортом (разів)</td>
+              <td>2016–2025</td>
+              <td class="num"><strong>1,024</strong></td>
+              <td>[1; 1,2]</td>
+              <td><span class="badge badge-optimal">Оптимальний</span></td>
+              <td>Позитивний (висхідний)</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Витрати на дослідження та розробки (% ВВП)</td>
+              <td>2013–2022</td>
+              <td class="num"><strong>0,368</strong></td>
+              <td>(0; 0,5)</td>
+              <td><span class="badge badge-danger">Абсолютна небезпека</span></td>
+              <td>Негативний (спадний)</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Співвідношення доходів найбагатших 10% і найбідніших 10% (разів)</td>
+              <td>2003–2024</td>
+              <td class="num"><strong>19,43</strong></td>
+              <td>(7; ∞)</td>
+              <td><span class="badge badge-danger">Абсолютна небезпека</span></td>
+              <td>Позитивний (зниження)</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>Загальний борг центрального уряду (% ВВП)</td>
+              <td>1995–2000</td>
+              <td class="num"><strong>13,86</strong></td>
+              <td>[0; 20]</td>
+              <td><span class="badge badge-optimal">Оптимальний</span></td>
+              <td>Позитивний (зниження)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Filter -->
+    <div class="filter-bar" role="toolbar" aria-label="Фільтр показників за рівнем безпеки">
+      <button class="filter-btn active" data-filter="all">Усі показники (9)</button>
+      <button class="filter-btn" data-filter="optimal">Оптимальний рівень (3)</button>
+      <button class="filter-btn" data-filter="satisfactory">Задовільний рівень (2)</button>
+      <button class="filter-btn" data-filter="unsatisfactory">Незадовільний рівень (2)</button>
+      <button class="filter-btn" data-filter="danger">Абсолютна небезпека (2)</button>
+    </div>
+
+    <!-- Container for Dynamic Indicator Cards & Charts -->
+    <div id="indicators-container"></div>
+
+    <!-- Threats & Safe/Unsafe Trends -->
+    <section class="card" style="margin-top: 32px; margin-bottom: 24px;">
+      <h2>⚖️ Безпечні та небезпечні тенденції й основні загрози</h2>
+      <div class="threats-grid">
+        <div class="threat-item strength">
+          <h3>✅ Безпечні тенденції (конкурентні переваги)</h3>
+          <p>
+            <strong>Демографічне відновлення та довголіття:</strong> після тимчасового зниження у 2020–2021 рр.
+            очікувана тривалість життя відновила зростання (до 83,23 року в жінок та 79,45 року в чоловіків у 2024 р.),
+            а дитяча смертність стабільно знижується.<br><br>
+            <strong>Збалансованість зовнішньої торгівлі:</strong> коефіцієнт покриття імпорту експортом зріс із 0,99 у 2016 р.
+            до 1,14 у 2025 р., закріпившись в оптимальному діапазоні [1; 1,2].<br><br>
+            <strong>Помірне боргове навантаження та скорочення розриву доходів:</strong> децильний коефіцієнт
+            скоротився майже вдвічі (з 29,57 у 2003 р. до 14,91 у 2024 р.).
+          </p>
+        </div>
+
+        <div class="threat-item risk">
+          <h3>⚠️ Небезпечні тенденції та ключові загрози</h3>
+          <p>
+            <strong>Критичне недофінансування науки та інновацій (R&amp;D):</strong> витрати на дослідження й розробки
+            становлять лише 0,368% ВВП при спадному тренді, що закріплює сировинну модель економіки (залежність від
+            експорту міді та літію) і створює загрозу технологічного відставання.<br><br>
+            <strong>Висока соціально-майнова нерівність:</strong> попри позитивну динаміку зниження, розрив доходів між
+            найбагатшими та найбіднішими 10% (14,91 раза у 2024 р.) удвічі перевищує поріг небезпеки (7 разів), що
+            формує ризики соціальної нестабільності.<br><br>
+            <strong>Зниження врожайності зернових та демографічні ризики:</strong> спадна динаміка врожайності (з 70,82 до
+            66,06 ц/га) через кліматичні посухи та перевищення оптимального порогу дитячої смертності (&lt; 5‰).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overall Analytical Conclusion -->
+    <section class="card">
+      <h2>🎯 Узагальнений аналітичний висновок</h2>
+      <p style="margin-bottom: 12px;">
+        За результатами комплексного аналізу 9 індикаторів <strong>рівень економічної безпеки Республіки Чилі
+        оцінюється як суперечливий (помірно задовільний)</strong> із вираженою асиметрією між макрофінансовою
+        стабільністю та структурно-соціальними вразливостями.
+      </p>
+      <p style="margin-bottom: 12px;">
+        <strong>5 із 9 показників (55,5%)</strong> перебувають у зоні <strong>оптимального або задовільного рівня</strong>:
+        країна демонструє високу очікувану тривалість життя (82,43 року для жінок і 77,91 року для чоловіків),
+        збалансовану зовнішню торгівлю (середній коефіцієнт покриття імпорту експортом — 1,024) та помірний державний
+        борг у досліджуваний період (13,86% ВВП). Позитивним сигналом є також стале зниження дитячої смертності та
+        поступове зменшення майнового розриву.
+      </p>
+      <p>
+        Водночас <strong>4 із 9 показників (44,5%)</strong> залишаються у <strong>незадовільній або критично небезпечній зоні</strong>.
+        Головними викликами для економічної безпеки Чилі є хронічно низькі витрати на науково-дослідні розробки
+        (0,368% ВВП — зона абсолютної небезпеки) та надмірна поляризація доходів населення (19,43 раза у середньому).
+        Для зміцнення економічної безпеки державі необхідно стимулювати інвестиції в інновації та диверсифікацію
+        промисловості, одночасно продовжуючи соціальні реформи для скорочення нерівності доходів і підвищення
+        доступності перинатальної медицини.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Гудим Владислав Володимирович · ДТЕУ (ФМТП, група 1-23) · Усі права захищено</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
